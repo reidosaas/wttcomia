@@ -1,0 +1,9 @@
+deploy_password=15s9put0=
+mysql_root_password=15s9put0=
+db_pass=15s9put0=
+redis_pass=15s9put0=
+jwt_secret=15s9put0
+jwt_refresh_secret=15s9put0
+deploy_email=deploy@topconversa.com.br
+db_user=root=
+db_name=whaticket
